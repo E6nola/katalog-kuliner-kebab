@@ -1,128 +1,310 @@
 <!DOCTYPE html>
-<html>
-        <head>
-            <title>Selamat Datang </title>
-        </head>
-        <body>
-            <!-- Bagian atas -->
-            <header>
-                <h1>Kebab Turki</h1>
-            </header>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kebab Turki Anatolia — Artisan Grill &amp; Culinary Storefront</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b43b1b'/%3E%3Ctext x='8' y='22' font-size='18' font-family='serif' fill='%23fdf8f2'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="brand">
+        <span class="brand__eyebrow">DAPUR PANGGANG · REMPAH TIMUR TENGAH</span>
+        <a href="#top" class="brand__name">Kebab Turki Anatolia</a>
+      </div>
 
-            <!-- Menu navigasi -->
-            <nav>
-                <table border="1" cellspacing="0" cellpadding="8">
-                <tr>
-                    <td><a href="#profil">Profil Kebab</a></td>
-                    <td><a href="#jenis">Jenis Kebab</a></td>
-                    <td><a href="#rasa">Rasa Kebab</a></td>
-                    <td><a href="#galeri">Galeri Kebab</a></td>
-                </tr>
-                </table>
-            </nav>
+      <nav class="topbar__nav" aria-label="Navigasi Halaman">
+        <a href="#menu">Katalog Menu</a>
+        <a href="#cerita">Tentang Kebab</a>
+        <a href="#galeri">Galeri Dapur</a>
+      </nav>
 
-            <!-- Konten utama -->
-            <main>
-                <!-- Bagian Profil -->
-                <section id="profil">
-                    <h2>Profil Kebab</h2>
-                    <p align="justify">
-                        Kebab adalah makanan khas Timur Tengah yang terkenal dengan cita rasa gurih dan 
-                        kaya bumbu rempah. Makanan ini biasanya terdiri dari daging yang dipanggang atau 
-                        dibakar, kemudian disajikan dengan roti pita atau tortila bersama sayuran segar 
-                        dan saus. Di Indonesia, kebab menjadi salah satu makanan cepat saji yang populer 
-                        karena praktis, mengenyangkan, dan cocok untuk semua kalangan. Selain itu, kebab 
-                        juga sering dipilih sebagai alternatif makanan modern yang tetap memiliki nuansa tradisional.
-                        Informasi detail tentang desa Pati
-                        <a href="https://id.wikipedia.org/wiki/Kebab" target="_blank">disini</a>
-                        <br><a href="#top">Kembali Ke Atas</a>
-                    </p>
-                </section>
+      <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Buka keranjang belanja">
+        <span>Keranjang</span>
+        <span class="cart-trigger__count" id="cartCount">0</span>
+        <span class="cart-trigger__total mono" id="cartTriggerTotal">Rp 0</span>
+      </button>
+    </div>
+  </header>
 
-                <!-- Bagian Pendidikan -->
-                <section id="jenis">
-                    <h2>Jenis Kebab</h2>
-                    <p align="justify">
-                        Kebab memiliki beberapa jenis yang berbeda, tergantung cara penyajian dan bahan yang digunakan. 
-                        Doner kebab adalah jenis yang paling populer, dagingnya dipanggang pada alat pemutar vertikal 
-                        lalu diiris tipis. Ada juga shish kebab, yaitu daging dan sayuran yang ditusuk lalu dibakar di 
-                        atas bara api. Sementara itu, kebab roll biasanya menggunakan tortila tipis yang digulung dengan 
-                        isian daging, sayur, dan saus, sehingga lebih mudah dibawa dan dimakan. Variasi jenis kebab ini 
-                        membuatnya semakin fleksibel untuk dinikmati sesuai selera.
-                        <a href="https://youngontop.com/10-jenis-kebab-populer-di-berbagai-negara" target="_blank">disini</a>
-                        <br><a href="#top">Kembali Ke Atas</a>
-                    </p>
-                </section>
-                
-                <!-- Bagian Karir-->
-                <section id="rasa">
-                    <h2>Rasa Kebab</h2>
-                    <p align="justify">
-                        Rasa kebab sangat beragam karena dipengaruhi oleh bumbu, jenis daging, serta saus yang digunakan. 
-                        Kebab umumnya memiliki rasa gurih dan sedikit smokey dari daging panggangnya. Jika menggunakan daging 
-                        sapi, cita rasanya lebih kuat, sedangkan ayam terasa lebih ringan. Ada juga varian kebab dengan keju 
-                        yang menambah rasa creamy dan gurih. Dari segi saus, biasanya ada pilihan saus tomat, saus sambal 
-                        pedas, hingga saus bawang putih yang memberi sensasi segar. Perpaduan rasa asin, gurih, pedas, dan 
-                        segar inilah yang menjadikan kebab digemari banyak orang.
-                        <br><a href="#top">Kembali Ke Atas</a>
-                    </p>
-                </section>
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="pill-badge">PANGGANG ARANG &amp; ROTI TORTILA HANGAT</span>
+          <h1>Cita Rasa Kebab Turki Autentik dengan Racikan Rempah Hangat</h1>
+          <p>
+            Dari irisan daging sapi panggang vertikal yang <em>smoky</em> hingga tortila gulung renyah dan piringan platter kaya saus bawang putih. Pilih level pedas, atur ukuran porsi, dan kirim pesanan WhatsApp siap cetak dalam hitungan detik.
+          </p>
+          <div class="hero__cta-row">
+            <a href="#menu" class="btn btn--primary">Jelajahi Menu</a>
+            <button type="button" class="btn btn--outline" id="heroOrderBtn">Buat Pesanan WhatsApp</button>
+          </div>
+          <dl class="hero__stats">
+            <div>
+              <dt>Roti &amp; Tortila</dt>
+              <dd>Dipanggang Fresh</dd>
+            </div>
+            <div>
+              <dt>Level Pedas</dt>
+              <dd>Mild s/d Extra</dd>
+            </div>
+            <div>
+              <dt>Saus Khas</dt>
+              <dd>Garlic Toum &amp; Sumac</dd>
+            </div>
+          </dl>
+        </div>
 
-                <!-- Bagian Galeri -->
-                    <section id="galeri">
-                        <h2>Galeri Kebab</h2>
-                        <p align="justify">
-                            Ini kebab yh teman teman
-                            <br>Ini salah satu foto kebab enak muah ngilerrr:
-                        </p>
-                        <br>
-                        <table>
-                            <tr>
-                                <th>Foto 1</th><th>Foto 2</th>
-                            </tr>
-                            <tr>
-                                <td><img src="gambar/kebab plate.jpeg" alt="Kebab Plate"></td>
-                                <td><img src="gambar/kebab roll.jpeg" alt="Kebab Roll"></td>
-                                <td>Sumber :"https://id.wikipedia.org/wiki/Kebab"</td>
-                            </tr>
+        <div class="hero__showcase">
+          <figure class="showcase-card showcase-card--primary">
+            <img src="gambar/kebab%20roll.jpeg" alt="Kebab Roll Tortila Panggang Khas Turki">
+            <figcaption>
+              <span class="mono">SIGNATURE WRAP</span>
+              <strong>Kebab Roll Daging Panggang</strong>
+            </figcaption>
+          </figure>
+          <figure class="showcase-card showcase-card--secondary">
+            <img src="gambar/kebab%20plate.jpeg" alt="Kebab Plate Piringan Lengkap dengan Sayuran Segar">
+            <figcaption>
+              <span class="mono">ROYAL PLATTER</span>
+              <strong>Anatolia Kebab Plate</strong>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
 
-                        </table>
-                            <br><a href="#top">Kembali Ke Atas</a>
-                    </section>
+    <section class="menu-section" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">PILIHAN HIDANGAN HARIAN</span>
+            <h2 id="menu-heading">Katalog Menu &amp; Kustomisasi</h2>
+          </div>
+          <p class="section-note">Klik <strong>Racik &amp; Pesan</strong> untuk memilih ukuran porsi, level pedas, serta ekstra topping.</p>
+        </div>
 
-                    <section>
-                        <form>
-                            <br>
-                            <h1>Silahkan Isi Data Anda Di Sini</h1>
-                            Nama  :<input type="text" name="tnama"><br>
-                            email :<input type="email" name="temail"><br>
-                            <input type="submit" value="Kirim">
-                            <br> 
-                        </form>
-                    </section>
+        <div class="controls-bar">
+          <div class="category-tabs" role="tablist" aria-label="Kategori Menu">
+            <button type="button" class="tab-btn is-active" data-category="All" role="tab" aria-selected="true">Semua Menu</button>
+            <button type="button" class="tab-btn" data-category="Signatures" role="tab" aria-selected="false">Signatures</button>
+            <button type="button" class="tab-btn" data-category="Platters" role="tab" aria-selected="false">Platters</button>
+            <button type="button" class="tab-btn" data-category="Sides & Drinks" role="tab" aria-selected="false">Sides &amp; Drinks</button>
+          </div>
 
-                    <section>
-                        <h1>Hobi</h1>
-                            <ul>
-                                <li>makan</li>
-                                <li>tidur</li>
-                                <li>rebahan</li>
-                            </ul>
-                            <h1>Keahlian</h1>
-                            <ol>
-                                <li>melupakan sesuatu</li>
-                                <li>bekerja dengan singkat</li>
-                                <li>mengetik</li>
-                            </ol>
-                    </section>
-            </main>
+          <div class="filter-group">
+            <label class="select-wrap" for="spiceFilter">
+              <span class="mono">PEDAS / DIET:</span>
+              <select id="spiceFilter">
+                <option value="All">Semua Varian</option>
+                <option value="Mild">Mild (Tidak Pedas)</option>
+                <option value="Medium">Medium Spice</option>
+                <option value="Spicy">Spicy / Pedas</option>
+                <option value="Vegetarian">Ramah Vegetarian</option>
+              </select>
+            </label>
 
-            <!-- Bagian bawah -->
-            <footer>
-                <hr>
-                <p>&copy; 2025 - Biografi Singkat Sultan Hafidz </p>
-            </footer>
-            
-        </body>
-    </body>
+            <label class="search-wrap" for="menuSearch">
+              <span class="sr-only">Cari menu kebab</span>
+              <input type="search" id="menuSearch" placeholder="Cari menu atau bahan...">
+            </label>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+        <div class="empty-menu hidden" id="emptyMenu">
+          <p>Tidak ada hidangan yang cocok dengan filter kategori atau rasa yang dipilih.</p>
+          <button type="button" class="btn btn--outline" id="resetMenuFilterBtn">Tampilkan Semua Menu</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section" id="cerita" aria-labelledby="story-heading">
+      <div class="container story-grid">
+        <article class="story-card">
+          <span class="eyebrow">PROFIL HIDANGAN</span>
+          <h2 id="story-heading">Warisan Panggang Vertikal &amp; Rempah</h2>
+          <p>
+            Kebab adalah hidangan khas Timur Tengah yang memadukan daging panggang berbumbu rempah hangat dengan roti pita atau tortila, sayuran renyah, serta saus gurih. Di Indonesia, kebab roll dan kebab plate digemari karena praktis, mengenyangkan, dan fleksibel diracik sesuai selera.
+          </p>
+          <a href="https://id.wikipedia.org/wiki/Kebab" target="_blank" rel="noopener noreferrer" class="text-link">Referensi Sejarah Kebab →</a>
+        </article>
+
+        <article class="story-card">
+          <span class="eyebrow">RAGAM SAJIAN</span>
+          <h3>Doner, Shish &amp; Tortila Roll</h3>
+          <p>
+            <strong>Doner Kebab</strong> dipanggang pada alat pemutar vertikal lalu diiris tipis agar tetap juicy; <strong>Shish Kebab</strong> ditusuk bersama paprika di atas bara api; sementara <strong>Kebab Roll</strong> membungkus seluruh isian hangat ke dalam tortila panggang keemasan.
+          </p>
+          <a href="https://youngontop.com/10-jenis-kebab-populer-di-berbagai-negara" target="_blank" rel="noopener noreferrer" class="text-link">Eksplorasi Ragam Kebab Dunia →</a>
+        </article>
+
+        <article class="story-card">
+          <span class="eyebrow">SPEKTRUM RASA</span>
+          <h3>Perpaduan Smokey, Creamy &amp; Pedas</h3>
+          <p>
+            Daging sapi menawarkan karakter rasa lebih kuat, daging ayam terasa lebih ringan, dan tambahan keju leleh menghadirkan tekstur creamy. Dipadukan dengan saus tomat segar, sambal pedas, dan garlic toum khas dapur kami.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="galeri" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">GALERI HIDANGAN ASLI</span>
+            <h2 id="gallery-heading">Dari Panggangan ke Meja Anda</h2>
+          </div>
+          <span class="mono">DOKUMENTASI VISUAL KATALOG</span>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="gambar/kebab%20plate.jpeg" alt="Kebab Plate dengan irisan daging panggang dan roti pita">
+            <figcaption>
+              <strong>Kebab Plate Spesial</strong>
+              <span>Sajian piring lengkap dengan daging iris, salad kol ungu, dan saus garlic.</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="gambar/kebab%20roll.jpeg" alt="Kebab Roll daging sapi tortila panggang">
+            <figcaption>
+              <strong>Kebab Roll Klasik</strong>
+              <span>Gulungan tortila panggang keemasan dengan isian melimpah siap santap.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <strong>Kebab Turki Anatolia</strong> · Katalog Kuliner &amp; Pemesanan Interaktif
+      </div>
+      <div class="mono">&copy; 2025 · Sultan Hafidz</div>
+    </div>
+  </footer>
+
+  <!-- Customize Item Modal -->
+  <div class="modal-backdrop hidden" id="customModal" role="dialog" aria-modal="true" aria-labelledby="customTitle">
+    <div class="modal-card">
+      <div class="modal-card__head">
+        <div>
+          <span class="eyebrow" id="customCategory">SIGNATURES</span>
+          <h2 id="customTitle">Nama Menu</h2>
+        </div>
+        <button type="button" class="icon-btn" id="closeCustomBtn" aria-label="Tutup jendela kustomisasi">&times;</button>
+      </div>
+
+      <form id="customForm" class="modal-card__body">
+        <p id="customDesc" class="custom-desc"></p>
+
+        <fieldset class="option-group">
+          <legend>Pilih Ukuran Porsi</legend>
+          <div class="option-pills" id="sizeOptions"></div>
+        </fieldset>
+
+        <fieldset class="option-group">
+          <legend>Level Pedas</legend>
+          <div class="option-pills" id="spiceOptions"></div>
+        </fieldset>
+
+        <fieldset class="option-group">
+          <legend>Ekstra Topping (Opsional)</legend>
+          <div class="topping-list" id="toppingOptions"></div>
+        </fieldset>
+
+        <div class="modal-card__footer">
+          <div class="price-summary">
+            <span class="mono">HARGA PER PORSI</span>
+            <strong id="customUnitPrice">Rp 0</strong>
+          </div>
+          <button type="submit" class="btn btn--primary" id="addToCartConfirmBtn">Tambah ke Keranjang</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-backdrop hidden" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+    <aside class="drawer">
+      <div class="drawer__head">
+        <div>
+          <span class="eyebrow">PESANAN ANDA</span>
+          <h2 id="cartDrawerTitle">Keranjang Belanja</h2>
+        </div>
+        <button type="button" class="icon-btn" id="closeCartBtn" aria-label="Tutup keranjang">&times;</button>
+      </div>
+
+      <div class="drawer__body" id="cartItemsContainer"></div>
+
+      <div class="drawer__foot">
+        <div class="subtotal-row">
+          <span>Subtotal Pesanan</span>
+          <strong class="mono" id="cartSubtotal">Rp 0</strong>
+        </div>
+        <div class="drawer__actions">
+          <button type="button" class="btn btn--outline" id="clearCartBtn">Kosongkan</button>
+          <button type="button" class="btn btn--primary" id="openWaModalBtn">Buat Pesan WhatsApp</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- WhatsApp Order Generator Modal -->
+  <div class="modal-backdrop hidden" id="waModal" role="dialog" aria-modal="true" aria-labelledby="waModalTitle">
+    <div class="modal-card modal-card--wide">
+      <div class="modal-card__head">
+        <div>
+          <span class="eyebrow">CHECKOUT RINGKAS</span>
+          <h2 id="waModalTitle">Generator Pesan Order WhatsApp</h2>
+        </div>
+        <button type="button" class="icon-btn" id="closeWaBtn" aria-label="Tutup generator WhatsApp">&times;</button>
+      </div>
+
+      <div class="modal-card__body">
+        <div class="wa-form-grid">
+          <label class="field">
+            <span>Nama Pemesan</span>
+            <input type="text" id="waCustomerName" placeholder="Contoh: Enola">
+          </label>
+          <label class="field">
+            <span>Metode Ambil</span>
+            <select id="waDeliveryMode">
+              <option value="Ambil di Gerai (Takeaway)">Ambil di Gerai (Takeaway)</option>
+              <option value="Antar Lokal (Delivery)">Antar Lokal (Delivery)</option>
+              <option value="Makan di Tempat (Dine-in)">Makan di Tempat (Dine-in)</option>
+            </select>
+          </label>
+        </div>
+        <label class="field">
+          <span>Catatan Tambahan / Alamat</span>
+          <input type="text" id="waNotes" placeholder="Misal: potong jadi dua, tanpa bawang bombay...">
+        </label>
+
+        <label class="field">
+          <span>Pratinjau Pesan WhatsApp</span>
+          <textarea id="waMessagePreview" rows="8" readonly></textarea>
+        </label>
+
+        <div class="modal-card__footer">
+          <button type="button" class="btn btn--outline" id="copyWaBtn">Salin Pesan</button>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--primary" id="openWaLinkBtn">Buka di WhatsApp →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
 </html>
