@@ -3,180 +3,332 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kebab Turki Anatolia — Artisan Grill &amp; Culinary Storefront</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b43b1b'/%3E%3Ctext x='8' y='22' font-size='18' font-family='serif' fill='%23fdf8f2'%3EK%3C/text%3E%3C/svg%3E">
+  <title>Anatolia Kebab | Katalog Kuliner &amp; Pemesanan</title>
+  <meta name="description" content="Katalog kuliner Kebab Turki Anatolia dengan kustomisasi porsi, level pedas, ekstra topping, ringkasan pesanan langsung, dan pemesanan WhatsApp.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F8D028'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%230A0A0A'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="container topbar__inner">
-      <div class="brand">
-        <span class="brand__eyebrow">DAPUR PANGGANG · REMPAH TIMUR TENGAH</span>
-        <a href="#top" class="brand__name">Kebab Turki Anatolia</a>
-      </div>
+  <a class="skip-link" href="#menu">Langsung ke Katalog Menu</a>
 
-      <nav class="topbar__nav" aria-label="Navigasi Halaman">
+  <header class="topbar">
+    <div class="sn-shell topbar__inner">
+      <a href="#top" class="brand-mark" aria-label="Anatolia Kebab">
+        <span>ANAT</span><span class="brand-mark__dot" aria-hidden="true"></span><span>LIA</span>
+      </a>
+
+      <nav class="topbar__nav" aria-label="Navigasi Utama">
         <a href="#menu">Katalog Menu</a>
         <a href="#cerita">Tentang Kebab</a>
         <a href="#galeri">Galeri Dapur</a>
       </nav>
 
-      <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Buka keranjang belanja">
-        <span>Keranjang</span>
-        <span class="cart-trigger__count" id="cartCount">0</span>
-        <span class="cart-trigger__total mono" id="cartTriggerTotal">Rp 0</span>
+      <button type="button" class="bag-trigger" id="openCartBtn" aria-label="Buka ringkasan pesanan">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+          <rect x="4" y="8" width="16" height="13"></rect>
+          <path d="M8 8V6a4 4 0 0 1 8 0v2"></path>
+        </svg>
+        <span>Pesanan</span>
+        <span class="bag-trigger__count tabular" id="cartCount">0</span>
+        <span class="bag-trigger__total tabular" id="cartTriggerTotal">Rp 0</span>
       </button>
     </div>
   </header>
 
   <main id="top">
-    <section class="hero">
-      <div class="container hero__grid">
-        <div class="hero__copy">
-          <span class="pill-badge">PANGGANG ARANG &amp; ROTI TORTILA HANGAT</span>
-          <h1>Cita Rasa Kebab Turki Autentik dengan Racikan Rempah Hangat</h1>
-          <p>
-            Dari irisan daging sapi panggang vertikal yang <em>smoky</em> hingga tortila gulung renyah dan piringan platter kaya saus bawang putih. Pilih level pedas, atur ukuran porsi, dan kirim pesanan WhatsApp siap cetak dalam hitungan detik.
-          </p>
-          <div class="hero__cta-row">
-            <a href="#menu" class="btn btn--primary">Jelajahi Menu</a>
-            <button type="button" class="btn btn--outline" id="heroOrderBtn">Buat Pesanan WhatsApp</button>
+    <!-- Section 1: Plate B Full-Bleed Sunburst Yellow Editorial Focal Hero -->
+    <section class="hero-plate" data-surface="solar" aria-labelledby="hero-heading">
+      <svg class="hero-plate__rings" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+        <circle cx="160" cy="160" r="118" stroke="#F8B828" stroke-width="44"></circle>
+      </svg>
+
+      <div class="sn-shell hero-plate__grid">
+        <div class="hero-plate__copy-wrap">
+          <span class="hero-spine sn-vertical-rl" aria-hidden="true">ANATOLIA · 2026</span>
+          <div class="hero-copy">
+            <h1 id="hero-heading">Kebab Turki <em>Panggang Arang</em></h1>
+            <p class="hero-copy__lead">
+              Irisan daging sapi berbumbu sumac dan jintan hangat dibalut tortila panggang renyah serta saus garlic toum. Pilih ukuran porsi, atur level pedas, lalu susun pesanan langsung ke ringkasan.
+            </p>
+
+            <div class="hero-config" aria-label="Racik cepat Anatolia Beef Kebab Roll">
+              <div class="hero-config__row">
+                <div class="hero-config__group">
+                  <span class="hero-config__label">Porsi</span>
+                  <div class="disc-group" role="group" aria-label="Pilih porsi flagship">
+                    <button type="button" class="disc-btn is-active" data-hero-size="Regular" aria-pressed="true" title="Porsi Regular">R</button>
+                    <button type="button" class="disc-btn" data-hero-size="Large" aria-pressed="false" title="Porsi Large">L</button>
+                    <button type="button" class="disc-btn" data-hero-size="Jumbo" aria-pressed="false" title="Porsi Jumbo">J</button>
+                  </div>
+                </div>
+
+                <div class="hero-config__group">
+                  <span class="hero-config__label">Pedas</span>
+                  <div class="disc-group" role="group" aria-label="Pilih level pedas flagship">
+                    <button type="button" class="disc-btn" data-hero-spice="Mild" aria-pressed="false">Mild</button>
+                    <button type="button" class="disc-btn is-active" data-hero-spice="Medium" aria-pressed="true">Med</button>
+                    <button type="button" class="disc-btn" data-hero-spice="Extra Pedas" aria-pressed="false">Hot</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero-actions">
+                <button type="button" class="btn btn--ink" id="heroQuickAddBtn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true">
+                    <line x1="12" y1="4" x2="12" y2="20"></line>
+                    <line x1="4" y1="12" x2="20" y2="12"></line>
+                  </svg>
+                  <span>Tambah Kebab Roll</span>
+                </button>
+                <button type="button" class="btn btn--white-on-solar" id="heroOrderBtn">Pesan via WhatsApp</button>
+              </div>
+            </div>
+
+            <dl class="hero-specs">
+              <div>
+                <dt>Tortila</dt>
+                <dd>Dipanggang Segar</dd>
+              </div>
+              <div>
+                <dt>Level Pedas</dt>
+                <dd>Mild s/d Extra</dd>
+              </div>
+              <div>
+                <dt>Saus Khas</dt>
+                <dd>Garlic Toum &amp; Sumac</dd>
+              </div>
+            </dl>
           </div>
-          <dl class="hero__stats">
-            <div>
-              <dt>Roti &amp; Tortila</dt>
-              <dd>Dipanggang Fresh</dd>
-            </div>
-            <div>
-              <dt>Level Pedas</dt>
-              <dd>Mild s/d Extra</dd>
-            </div>
-            <div>
-              <dt>Saus Khas</dt>
-              <dd>Garlic Toum &amp; Sumac</dd>
-            </div>
-          </dl>
         </div>
 
-        <div class="hero__showcase">
-          <figure class="showcase-card showcase-card--primary">
-            <img src="gambar/kebab%20roll.jpeg" alt="Kebab Roll Tortila Panggang Khas Turki">
-            <figcaption>
-              <span class="mono">SIGNATURE WRAP</span>
-              <strong>Kebab Roll Daging Panggang</strong>
+        <div class="hero-stage">
+          <figure class="hero-plate-fig">
+            <div class="hero-plate-fig__media">
+              <img src="gambar/kebab%20roll.jpeg" alt="Anatolia Beef Kebab Roll dalam tortila panggang hangat dengan selada dan saus" width="275" height="183" fetchpriority="high">
+              <span class="edge-price-tag edge-price-tag--white sn-vertical-rl tabular" id="heroLivePrice">Rp 24K</span>
+            </div>
+            <figcaption class="hero-plate-fig__caption">
+              <div>
+                <span class="hero-plate-fig__title">01 · Anatolia Beef Roll</span>
+                <span class="hero-plate-fig__sub" id="heroSelectionMeta">Regular · Medium</span>
+              </div>
+              <button type="button" class="hairline-plus-btn" data-customize-id="kebab-roll-signature" aria-label="Racik detail Anatolia Beef Kebab Roll">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true">
+                  <line x1="12" y1="4" x2="12" y2="20"></line>
+                  <line x1="4" y1="12" x2="20" y2="12"></line>
+                </svg>
+              </button>
             </figcaption>
           </figure>
-          <figure class="showcase-card showcase-card--secondary">
-            <img src="gambar/kebab%20plate.jpeg" alt="Kebab Plate Piringan Lengkap dengan Sayuran Segar">
-            <figcaption>
-              <span class="mono">ROYAL PLATTER</span>
-              <strong>Anatolia Kebab Plate</strong>
+
+          <figure class="hero-plate-fig hero-plate-fig--secondary">
+            <div class="hero-plate-fig__media">
+              <img src="gambar/kebab%20plate.jpeg" alt="Royal Doner Kebab Plate disajikan dengan roti pita hangat, bawang merah, dan delima" width="275" height="183" fetchpriority="high">
+              <span class="edge-price-tag edge-price-tag--white sn-vertical-rl tabular">Rp 36K</span>
+            </div>
+            <figcaption class="hero-plate-fig__caption">
+              <div>
+                <span class="hero-plate-fig__title">02 · Royal Doner Plate</span>
+                <span class="hero-plate-fig__sub">Porsi Piring Komplit</span>
+              </div>
+              <button type="button" class="hairline-plus-btn" data-customize-id="kebab-plate-royal" aria-label="Racik detail Royal Doner Kebab Plate">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true">
+                  <line x1="12" y1="4" x2="12" y2="20"></line>
+                  <line x1="4" y1="12" x2="20" y2="12"></line>
+                </svg>
+              </button>
             </figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <section class="menu-section" id="menu" aria-labelledby="menu-heading">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow">PILIHAN HIDANGAN HARIAN</span>
-            <h2 id="menu-heading">Katalog Menu &amp; Kustomisasi</h2>
+    <!-- Section 2: Phi 61.8% : 38.2% Asymmetric Menu Catalog + Canonical Plate C Tri-Band Order Bag -->
+    <section class="storefront-section" id="menu" data-surface="light" aria-labelledby="menu-heading">
+      <div class="sn-shell phi-workspace">
+        <div class="catalog-col">
+          <div class="section-header">
+            <h2 id="menu-heading">Katalog Menu</h2>
+            <span class="section-header__meta tabular" id="menuCountLabel">07 Hidangan</span>
           </div>
-          <p class="section-note">Klik <strong>Racik &amp; Pesan</strong> untuk memilih ukuran porsi, level pedas, serta ekstra topping.</p>
+
+          <div class="controls-strip">
+            <div class="category-tabs" role="tablist" aria-label="Filter kategori menu">
+              <button type="button" class="tab-btn is-active" data-category="All" role="tab" aria-selected="true">Semua Menu</button>
+              <button type="button" class="tab-btn" data-category="Signatures" role="tab" aria-selected="false">Signatures</button>
+              <button type="button" class="tab-btn" data-category="Platters" role="tab" aria-selected="false">Platters</button>
+              <button type="button" class="tab-btn" data-category="Sides & Drinks" role="tab" aria-selected="false">Sides &amp; Drinks</button>
+            </div>
+
+            <div class="filter-controls">
+              <div class="underline-field">
+                <label class="underline-field__label" for="spiceFilter">Varian Pedas &amp; Diet</label>
+                <div class="underline-field__control">
+                  <select id="spiceFilter">
+                    <option value="All">Semua Varian</option>
+                    <option value="Mild">Mild (Tidak Pedas)</option>
+                    <option value="Medium">Medium Spice</option>
+                    <option value="Spicy">Spicy / Pedas</option>
+                    <option value="Vegetarian">Ramah Vegetarian</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="underline-field">
+                <label class="underline-field__label" for="menuSearch">Cari Menu atau Bahan</label>
+                <div class="underline-field__control">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+                  </svg>
+                  <input type="search" id="menuSearch" placeholder="Contoh: sumac, ayam, falafel...">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+
+          <div class="empty-panel hidden" id="emptyMenu">
+            <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+              <circle cx="22" cy="22" r="15" stroke="#F8B828" stroke-width="7"></circle>
+            </svg>
+            <h3>Tidak Ada Hidangan yang Cocok</h3>
+            <p>Coba ubah kata kunci pencarian atau pilih ulang kategori serta level pedas untuk melihat seluruh sajian Anatolia.</p>
+            <button type="button" class="btn btn--outline-ink" id="resetMenuFilterBtn">Tampilkan Semua Menu</button>
+          </div>
         </div>
 
-        <div class="controls-bar">
-          <div class="category-tabs" role="tablist" aria-label="Kategori Menu">
-            <button type="button" class="tab-btn is-active" data-category="All" role="tab" aria-selected="true">Semua Menu</button>
-            <button type="button" class="tab-btn" data-category="Signatures" role="tab" aria-selected="false">Signatures</button>
-            <button type="button" class="tab-btn" data-category="Platters" role="tab" aria-selected="false">Platters</button>
-            <button type="button" class="tab-btn" data-category="Sides & Drinks" role="tab" aria-selected="false">Sides &amp; Drinks</button>
-          </div>
+        <!-- Right 38.2% Sticky Canonical Plate C Tri-Band Order Bag -->
+        <aside class="bag-col" id="orderBag" aria-labelledby="bag-heading">
+          <div class="triband">
+            <div class="triband__top">
+              <div class="triband__head">
+                <div class="triband__title-group">
+                  <h2 id="bag-heading">Ringkasan Pesanan</h2>
+                  <span class="triband__badge tabular" id="bagCountBadge">0</span>
+                </div>
+                <button type="button" class="text-action-btn" id="clearCartBtn">Kosongkan</button>
+              </div>
+              <div class="triband__list" id="desktopCartItems"></div>
+            </div>
 
-          <div class="filter-group">
-            <label class="select-wrap" for="spiceFilter">
-              <span class="mono">PEDAS / DIET:</span>
-              <select id="spiceFilter">
-                <option value="All">Semua Varian</option>
-                <option value="Mild">Mild (Tidak Pedas)</option>
-                <option value="Medium">Medium Spice</option>
-                <option value="Spicy">Spicy / Pedas</option>
-                <option value="Vegetarian">Ramah Vegetarian</option>
-              </select>
-            </label>
+            <div class="triband__summary">
+              <div class="summary-row">
+                <span>Porsi Terpilih</span>
+                <strong class="tabular" id="desktopCartQty">0 Porsi</strong>
+              </div>
+              <div class="summary-row">
+                <span>Level Pedas</span>
+                <strong id="desktopCartSpice">Belum dipilih</strong>
+              </div>
+              <div class="summary-row">
+                <span>Sub Total</span>
+                <strong class="tabular" id="desktopCartSubtotal">Rp 0</strong>
+              </div>
+              <div class="summary-total">
+                <span class="summary-total__label">Total</span>
+                <strong class="summary-total__val tabular" id="desktopCartTotal">Rp 0</strong>
+              </div>
+            </div>
 
-            <label class="search-wrap" for="menuSearch">
-              <span class="sr-only">Cari menu kebab</span>
-              <input type="search" id="menuSearch" placeholder="Cari menu atau bahan...">
-            </label>
+            <button type="button" class="triband__cta" id="openWaModalBtn">
+              <span>Pesan Sekarang</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true">
+                <line x1="6" y1="18" x2="18" y2="6"></line>
+                <polyline points="9 6 18 6 18 15"></polyline>
+              </svg>
+            </button>
           </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 3: Stone Mist Editorial Monograph -->
+    <section class="story-section" id="cerita" data-surface="stone" aria-labelledby="story-heading">
+      <svg class="story-section__ring" viewBox="0 0 260 260" fill="none" aria-hidden="true">
+        <circle cx="130" cy="130" r="96" stroke="#F8B828" stroke-width="34"></circle>
+      </svg>
+
+      <div class="sn-shell">
+        <div class="section-header">
+          <h2 id="story-heading">Warisan Panggang &amp; Rempah</h2>
+          <span class="section-header__meta">Tiga Pilar Dapur</span>
         </div>
 
-        <div class="menu-grid" id="menuGrid"></div>
-        <div class="empty-menu hidden" id="emptyMenu">
-          <p>Tidak ada hidangan yang cocok dengan filter kategori atau rasa yang dipilih.</p>
-          <button type="button" class="btn btn--outline" id="resetMenuFilterBtn">Tampilkan Semua Menu</button>
+        <div class="story-grid">
+          <article class="story-entry">
+            <span class="story-entry__num tabular" aria-hidden="true">01</span>
+            <h3>Panggang Vertikal Autentik</h3>
+            <p>
+              Kebab memadukan daging panggang berbumbu rempah hangat dengan roti pita atau tortila, sayuran renyah, serta saus gurih. Di Indonesia, kebab roll dan kebab plate digemari karena praktis, mengenyangkan, dan luwes diracik sesuai selera.
+            </p>
+            <a href="https://id.wikipedia.org/wiki/Kebab" target="_blank" rel="noopener noreferrer" class="editorial-link">
+              <span>Referensi Sejarah Kebab</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true">
+                <line x1="6" y1="18" x2="18" y2="6"></line>
+                <polyline points="9 6 18 6 18 15"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="story-entry">
+            <span class="story-entry__num tabular" aria-hidden="true">02</span>
+            <h3>Doner, Shish &amp; Tortila Roll</h3>
+            <p>
+              <strong>Doner Kebab</strong> dipanggang pada pemutar vertikal lalu diiris tipis agar tetap lembut; <strong>Shish Kebab</strong> ditusuk bersama paprika di atas bara api; sedangkan <strong>Kebab Roll</strong> membungkus isian hangat dalam tortila panggang keemasan.
+            </p>
+            <a href="https://youngontop.com/10-jenis-kebab-populer-di-berbagai-negara" target="_blank" rel="noopener noreferrer" class="editorial-link">
+              <span>Ragam Kebab Dunia</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true">
+                <line x1="6" y1="18" x2="18" y2="6"></line>
+                <polyline points="9 6 18 6 18 15"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="story-entry">
+            <span class="story-entry__num tabular" aria-hidden="true">03</span>
+            <h3>Spektrum Smokey &amp; Pedas</h3>
+            <p>
+              Daging sapi membawa karakter rasa lebih kuat, daging ayam terasa lebih ringan, dan lelehan keju menghadirkan tekstur lembut. Seluruhnya diseimbangkan dengan saus tomat segar, sambal harissa pedas, serta garlic toum dapur Anatolia.
+            </p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="story-section" id="cerita" aria-labelledby="story-heading">
-      <div class="container story-grid">
-        <article class="story-card">
-          <span class="eyebrow">PROFIL HIDANGAN</span>
-          <h2 id="story-heading">Warisan Panggang Vertikal &amp; Rempah</h2>
-          <p>
-            Kebab adalah hidangan khas Timur Tengah yang memadukan daging panggang berbumbu rempah hangat dengan roti pita atau tortila, sayuran renyah, serta saus gurih. Di Indonesia, kebab roll dan kebab plate digemari karena praktis, mengenyangkan, dan fleksibel diracik sesuai selera.
-          </p>
-          <a href="https://id.wikipedia.org/wiki/Kebab" target="_blank" rel="noopener noreferrer" class="text-link">Referensi Sejarah Kebab →</a>
-        </article>
-
-        <article class="story-card">
-          <span class="eyebrow">RAGAM SAJIAN</span>
-          <h3>Doner, Shish &amp; Tortila Roll</h3>
-          <p>
-            <strong>Doner Kebab</strong> dipanggang pada alat pemutar vertikal lalu diiris tipis agar tetap juicy; <strong>Shish Kebab</strong> ditusuk bersama paprika di atas bara api; sementara <strong>Kebab Roll</strong> membungkus seluruh isian hangat ke dalam tortila panggang keemasan.
-          </p>
-          <a href="https://youngontop.com/10-jenis-kebab-populer-di-berbagai-negara" target="_blank" rel="noopener noreferrer" class="text-link">Eksplorasi Ragam Kebab Dunia →</a>
-        </article>
-
-        <article class="story-card">
-          <span class="eyebrow">SPEKTRUM RASA</span>
-          <h3>Perpaduan Smokey, Creamy &amp; Pedas</h3>
-          <p>
-            Daging sapi menawarkan karakter rasa lebih kuat, daging ayam terasa lebih ringan, dan tambahan keju leleh menghadirkan tekstur creamy. Dipadukan dengan saus tomat segar, sambal pedas, dan garlic toum khas dapur kami.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="gallery-section" id="galeri" aria-labelledby="gallery-heading">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow">GALERI HIDANGAN ASLI</span>
-            <h2 id="gallery-heading">Dari Panggangan ke Meja Anda</h2>
-          </div>
-          <span class="mono">DOKUMENTASI VISUAL KATALOG</span>
+    <!-- Section 4: Pure White Diptych Gallery -->
+    <section class="gallery-section" id="galeri" data-surface="light" aria-labelledby="gallery-heading">
+      <div class="sn-shell">
+        <div class="section-header">
+          <h2 id="gallery-heading">Dari Panggangan ke Meja</h2>
+          <span class="section-header__meta">Dokumentasi Asli</span>
         </div>
-        <div class="gallery-grid">
-          <figure class="gallery-item">
-            <img src="gambar/kebab%20plate.jpeg" alt="Kebab Plate dengan irisan daging panggang dan roti pita">
+
+        <div class="diptych-grid">
+          <figure class="diptych-figure">
+            <div class="diptych-figure__media">
+              <img src="gambar/kebab%20plate.jpeg" alt="Kebab Plate dengan daging panggang, roti pita hangat, bawang merah, dan delima segar" width="275" height="183" decoding="async">
+              <span class="edge-price-tag sn-vertical-rl">PLATTER</span>
+            </div>
             <figcaption>
-              <strong>Kebab Plate Spesial</strong>
-              <span>Sajian piring lengkap dengan daging iris, salad kol ungu, dan saus garlic.</span>
+              <h3>Kebab Plate Spesial</h3>
+              <p>Sajian piring lengkap berisi daging panggang iris, roti pita hangat, salad kol ungu, dan saus garlic toum.</p>
             </figcaption>
           </figure>
-          <figure class="gallery-item">
-            <img src="gambar/kebab%20roll.jpeg" alt="Kebab Roll daging sapi tortila panggang">
+
+          <figure class="diptych-figure">
+            <div class="diptych-figure__media">
+              <img src="gambar/kebab%20roll.jpeg" alt="Kebab Roll daging panggang terbalut tortila renyah dan selada hijau" width="275" height="183" decoding="async">
+              <span class="edge-price-tag sn-vertical-rl">WRAP</span>
+            </div>
             <figcaption>
-              <strong>Kebab Roll Klasik</strong>
-              <span>Gulungan tortila panggang keemasan dengan isian melimpah siap santap.</span>
+              <h3>Kebab Roll Klasik</h3>
+              <p>Gulungan tortila panggang keemasan dengan isian daging rempah melimpah yang siap dinikmati kapan saja.</p>
             </figcaption>
           </figure>
         </div>
@@ -184,120 +336,178 @@
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
+  <footer class="site-footer" data-surface="noir">
+    <div class="sn-shell footer-inner">
       <div>
-        <strong>Kebab Turki Anatolia</strong> · Katalog Kuliner &amp; Pemesanan Interaktif
+        <a href="#top" class="brand-mark brand-mark--noir" aria-label="Kembali ke atas Anatolia Kebab">
+          <span>ANAT</span><span class="brand-mark__dot" aria-hidden="true"></span><span>LIA</span>
+        </a>
+        <div class="footer-meta">Muhammad Sultan Hafidz Herawan · S1 Sistem Informasi · Fakultas Teknologi Cerdas (FTC) · UDINUS</div>
       </div>
-      <div class="mono">&copy; 2025 · Sultan Hafidz</div>
+
+      <nav class="footer-links" aria-label="Navigasi Footer">
+        <a href="#menu">Katalog Menu</a>
+        <a href="#cerita">Tentang Kebab</a>
+        <a href="#galeri">Galeri Dapur</a>
+      </nav>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Bottom Bar (Visible on <= 1080px) -->
+  <div class="mobile-bag-bar" id="mobileBagBar">
+    <button type="button" class="mobile-bag-bar__info" id="mobileOpenBagBtn" aria-label="Lihat detail ringkasan pesanan">
+      <div>
+        <span class="mobile-bag-bar__count tabular" id="mobileBagCount">0 Porsi</span>
+        <strong class="mobile-bag-bar__total tabular" id="mobileBagTotal">Rp 0</strong>
+      </div>
+      <span class="mobile-bag-bar__count">Rincian</span>
+    </button>
+    <button type="button" class="mobile-bag-bar__cta" id="mobileCheckoutBtn">Pesan</button>
+  </div>
 
   <!-- Customize Item Modal -->
   <div class="modal-backdrop hidden" id="customModal" role="dialog" aria-modal="true" aria-labelledby="customTitle">
     <div class="modal-card">
       <div class="modal-card__head">
         <div>
-          <span class="eyebrow" id="customCategory">SIGNATURES</span>
-          <h2 id="customTitle">Nama Menu</h2>
+          <h2 id="customTitle">Racik Hidangan</h2>
+          <p class="modal-card__sub" id="customCategory">SIGNATURES</p>
         </div>
-        <button type="button" class="icon-btn" id="closeCustomBtn" aria-label="Tutup jendela kustomisasi">&times;</button>
+        <button type="button" class="icon-close-btn" id="closeCustomBtn" aria-label="Tutup jendela kustomisasi">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19"></line>
+            <line x1="19" y1="5" x2="5" y2="19"></line>
+          </svg>
+        </button>
       </div>
 
-      <form id="customForm" class="modal-card__body">
-        <p id="customDesc" class="custom-desc"></p>
+      <form id="customForm">
+        <div class="modal-card__body">
+          <p id="customDesc" class="custom-desc"></p>
 
-        <fieldset class="option-group">
-          <legend>Pilih Ukuran Porsi</legend>
-          <div class="option-pills" id="sizeOptions"></div>
-        </fieldset>
+          <fieldset class="option-group">
+            <legend>Ukuran Porsi</legend>
+            <div class="option-pills" id="sizeOptions"></div>
+          </fieldset>
 
-        <fieldset class="option-group">
-          <legend>Level Pedas</legend>
-          <div class="option-pills" id="spiceOptions"></div>
-        </fieldset>
+          <fieldset class="option-group">
+            <legend>Level Pedas</legend>
+            <div class="option-pills" id="spiceOptions"></div>
+          </fieldset>
 
-        <fieldset class="option-group">
-          <legend>Ekstra Topping (Opsional)</legend>
-          <div class="topping-list" id="toppingOptions"></div>
-        </fieldset>
+          <fieldset class="option-group">
+            <legend>Ekstra Topping (Opsional)</legend>
+            <div class="topping-list" id="toppingOptions"></div>
+          </fieldset>
+        </div>
 
-        <div class="modal-card__footer">
-          <div class="price-summary">
-            <span class="mono">HARGA PER PORSI</span>
-            <strong id="customUnitPrice">Rp 0</strong>
+        <div class="modal-triband">
+          <div class="modal-triband__price">
+            <span>Harga Per Porsi</span>
+            <strong class="tabular" id="customUnitPrice">Rp 0</strong>
           </div>
-          <button type="submit" class="btn btn--primary" id="addToCartConfirmBtn">Tambah ke Keranjang</button>
+          <button type="submit" class="triband__cta" id="addToCartConfirmBtn">Tambah ke Keranjang</button>
         </div>
       </form>
     </div>
   </div>
 
-  <!-- Cart Drawer -->
+  <!-- Mobile Tri-Band Cart Drawer -->
   <div class="drawer-backdrop hidden" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
-    <aside class="drawer">
-      <div class="drawer__head">
-        <div>
-          <span class="eyebrow">PESANAN ANDA</span>
-          <h2 id="cartDrawerTitle">Keranjang Belanja</h2>
+    <aside class="drawer-sheet">
+      <div class="drawer-sheet__head">
+        <div class="triband__title-group">
+          <h2 id="cartDrawerTitle">Ringkasan Pesanan</h2>
+          <span class="triband__badge tabular" id="drawerCountBadge">0</span>
         </div>
-        <button type="button" class="icon-btn" id="closeCartBtn" aria-label="Tutup keranjang">&times;</button>
+        <button type="button" class="icon-close-btn" id="closeCartBtn" aria-label="Tutup ringkasan pesanan">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19"></line>
+            <line x1="19" y1="5" x2="5" y2="19"></line>
+          </svg>
+        </button>
       </div>
 
-      <div class="drawer__body" id="cartItemsContainer"></div>
+      <div class="drawer-sheet__body" id="cartItemsContainer"></div>
 
-      <div class="drawer__foot">
-        <div class="subtotal-row">
-          <span>Subtotal Pesanan</span>
-          <strong class="mono" id="cartSubtotal">Rp 0</strong>
+      <div class="triband__summary">
+        <div class="summary-row">
+          <span>Level Pedas</span>
+          <strong id="drawerCartSpice">Belum dipilih</strong>
         </div>
-        <div class="drawer__actions">
-          <button type="button" class="btn btn--outline" id="clearCartBtn">Kosongkan</button>
-          <button type="button" class="btn btn--primary" id="openWaModalBtn">Buat Pesan WhatsApp</button>
+        <div class="summary-row">
+          <span>Sub Total</span>
+          <strong class="tabular" id="cartSubtotal">Rp 0</strong>
+        </div>
+        <div class="summary-total">
+          <span class="summary-total__label">Total</span>
+          <strong class="summary-total__val tabular" id="drawerCartTotal">Rp 0</strong>
         </div>
       </div>
+
+      <button type="button" class="triband__cta" id="drawerCheckoutBtn">
+        <span>Pesan Sekarang</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true">
+          <line x1="6" y1="18" x2="18" y2="6"></line>
+          <polyline points="9 6 18 6 18 15"></polyline>
+        </svg>
+      </button>
     </aside>
   </div>
 
-  <!-- WhatsApp Order Generator Modal -->
+  <!-- WhatsApp Order Checkout Modal -->
   <div class="modal-backdrop hidden" id="waModal" role="dialog" aria-modal="true" aria-labelledby="waModalTitle">
     <div class="modal-card modal-card--wide">
       <div class="modal-card__head">
         <div>
-          <span class="eyebrow">CHECKOUT RINGKAS</span>
-          <h2 id="waModalTitle">Generator Pesan Order WhatsApp</h2>
+          <h2 id="waModalTitle">Konfirmasi Pesan WhatsApp</h2>
+          <p class="modal-card__sub">Format Order Siap Kirim</p>
         </div>
-        <button type="button" class="icon-btn" id="closeWaBtn" aria-label="Tutup generator WhatsApp">&times;</button>
+        <button type="button" class="icon-close-btn" id="closeWaBtn" aria-label="Tutup konfirmasi WhatsApp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19"></line>
+            <line x1="19" y1="5" x2="5" y2="19"></line>
+          </svg>
+        </button>
       </div>
 
       <div class="modal-card__body">
+        <div class="form-alert hidden" id="waFormAlert" role="alert" tabindex="-1"></div>
+
         <div class="wa-form-grid">
-          <label class="field">
-            <span>Nama Pemesan</span>
-            <input type="text" id="waCustomerName" placeholder="Contoh: Enola">
-          </label>
-          <label class="field">
-            <span>Metode Ambil</span>
+          <div class="form-field">
+            <label class="form-field__label" for="waCustomerName">Nama Pemesan</label>
+            <input type="text" id="waCustomerName" placeholder="Contoh: Sultan" autocomplete="name">
+          </div>
+          <div class="form-field">
+            <label class="form-field__label" for="waDeliveryMode">Metode Pengambilan</label>
             <select id="waDeliveryMode">
               <option value="Ambil di Gerai (Takeaway)">Ambil di Gerai (Takeaway)</option>
               <option value="Antar Lokal (Delivery)">Antar Lokal (Delivery)</option>
               <option value="Makan di Tempat (Dine-in)">Makan di Tempat (Dine-in)</option>
             </select>
-          </label>
+          </div>
         </div>
-        <label class="field">
-          <span>Catatan Tambahan / Alamat</span>
+
+        <div class="form-field">
+          <label class="form-field__label" for="waNotes">Catatan Tambahan atau Alamat</label>
           <input type="text" id="waNotes" placeholder="Misal: potong jadi dua, tanpa bawang bombay...">
-        </label>
+        </div>
 
-        <label class="field">
-          <span>Pratinjau Pesan WhatsApp</span>
+        <div class="form-field">
+          <label class="form-field__label" for="waMessagePreview">Pratinjau Pesan WhatsApp</label>
           <textarea id="waMessagePreview" rows="8" readonly></textarea>
-        </label>
+        </div>
 
-        <div class="modal-card__footer">
-          <button type="button" class="btn btn--outline" id="copyWaBtn">Salin Pesan</button>
-          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--primary" id="openWaLinkBtn">Buka di WhatsApp →</a>
+        <div class="modal-actions-row">
+          <button type="button" class="btn btn--outline-ink" id="copyWaBtn">Salin Pesan</button>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--solar" id="openWaLinkBtn">
+            <span>Kirim via WhatsApp</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true">
+              <line x1="6" y1="18" x2="18" y2="6"></line>
+              <polyline points="9 6 18 6 18 15"></polyline>
+            </svg>
+          </a>
         </div>
       </div>
     </div>
