@@ -7,7 +7,7 @@ const MENU_ITEMS = [
     spice: 'Medium',
     dietTag: 'Best Seller',
     image: 'gambar/kebab%20roll.jpeg',
-    imageAlt: 'Anatolia Beef Kebab Roll',
+    imageAlt: 'Anatolia Beef Kebab Roll dalam tortila panggang renyah',
     desc: 'Irisan daging sapi panggang vertikal berbumbu sumac dan jintan, dibalut tortila panggang renyah bersama selada, tomat, dan saus garlic toum.'
   },
   {
@@ -18,7 +18,7 @@ const MENU_ITEMS = [
     spice: 'Mild',
     dietTag: 'High Protein',
     image: 'gambar/kebab%20roll.jpeg',
-    imageAlt: 'Smoked Chicken Shawarma Roll',
+    imageAlt: 'Smoked Chicken Shawarma Roll dengan ayam panggang dan saus bawang putih',
     desc: 'Dada ayam marinasi yoghurt lemon yang dipanggang hingga harum, disajikan ringan dengan acar timun dan saus krim bawang putih.'
   },
   {
@@ -29,7 +29,7 @@ const MENU_ITEMS = [
     spice: 'Spicy',
     dietTag: 'Extra Smokey',
     image: 'gambar/kebab%20roll.jpeg',
-    imageAlt: 'Fire Harissa Lamb Roll',
+    imageAlt: 'Fire Harissa Lamb Roll dengan pasta cabai harissa dan bawang karamel',
     desc: 'Perpaduan daging panggang berempah dengan pasta cabai harissa panggang, bawang karamel, dan tortila tipis garing.'
   },
   {
@@ -40,7 +40,7 @@ const MENU_ITEMS = [
     spice: 'Medium',
     dietTag: 'Porsi Komplit',
     image: 'gambar/kebab%20plate.jpeg',
-    imageAlt: 'Royal Doner Kebab Plate',
+    imageAlt: 'Royal Doner Kebab Plate lengkap dengan roti pita dan salad',
     desc: 'Sajian piring lengkap: daging sapi iris melimpah, potongan roti pita hangat, salad kol ungu, kentang berbumbu, dan duo saus khas.'
   },
   {
@@ -51,7 +51,7 @@ const MENU_ITEMS = [
     spice: 'Mild',
     dietTag: 'Vegetarian',
     image: 'gambar/kebab%20plate.jpeg',
-    imageAlt: 'Garden Falafel & Pita Platter',
+    imageAlt: 'Garden Falafel dan Pita Platter vegetarian dengan saus tahini lemon',
     desc: 'Bola kacang arab panggang renyah disajikan di atas piringan salad segar, roti pita hangat, dan saus tahini lemon tanpa daging.'
   },
   {
@@ -62,7 +62,7 @@ const MENU_ITEMS = [
     spice: 'Mild',
     dietTag: 'Vegetarian',
     svgType: 'fries',
-    desc: 'Kentang goreng potongan tebal ditaburi garam laut, paprika asap, dan bubuk sumac asam-segar dengan cocolan garlic toum.'
+    desc: 'Kentang goreng potongan tebal ditaburi garam laut, paprika asap, dan bubuk sumac segar dengan cocolan garlic toum.'
   },
   {
     id: 'drinks-turkish-ayran',
@@ -77,27 +77,31 @@ const MENU_ITEMS = [
 ];
 
 const SVG_SIDES = {
-  fries: `<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi Sumac Fries">
-    <rect width="400" height="250" fill="#f5ebdd"/>
-    <ellipse cx="200" cy="196" rx="115" ry="22" fill="#e4d5c3"/>
-    <rect x="135" y="95" width="130" height="92" rx="14" fill="#b43b1b"/>
-    <g fill="#e5a93c" stroke="#8f2d13" stroke-width="1.5">
-      <rect x="148" y="54" width="16" height="58" rx="4" transform="rotate(-8 148 54)"/>
-      <rect x="174" y="42" width="16" height="68" rx="4"/>
-      <rect x="200" y="38" width="16" height="72" rx="4"/>
-      <rect x="226" y="48" width="16" height="64" rx="4" transform="rotate(7 226 48)"/>
+  fries: `<svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi Sumac Crispy Fries dan saus garlic toum">
+    <rect width="360" height="240" fill="#ECEEE9"/>
+    <circle cx="88" cy="182" r="56" fill="none" stroke="#F8B828" stroke-width="18"/>
+    <line x1="36" y1="196" x2="324" y2="196" stroke="#0A0A0A" stroke-width="1.25"/>
+    <g fill="#F8D028" stroke="#0A0A0A" stroke-width="1.25">
+      <rect x="118" y="64" width="16" height="72" transform="rotate(-7 118 64)"/>
+      <rect x="144" y="50" width="16" height="84"/>
+      <rect x="170" y="44" width="16" height="90"/>
+      <rect x="196" y="54" width="16" height="80" transform="rotate(6 196 54)"/>
     </g>
-    <circle cx="305" cy="168" r="24" fill="#ffffff" stroke="#3c2a21" stroke-width="2"/>
-    <circle cx="305" cy="168" r="14" fill="#fdf3d7"/>
+    <polygon points="108,112 224,112 210,196 122,196" fill="#0A0A0A"/>
+    <rect x="134" y="144" width="64" height="20" fill="#FFFFFF"/>
+    <circle cx="272" cy="166" r="28" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.25"/>
+    <circle cx="272" cy="166" r="14" fill="#F8D028"/>
   </svg>`,
-  drink: `<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi Minuman Segar Timur Tengah">
-    <rect width="400" height="250" fill="#f5ebdd"/>
-    <path d="M150 62 H250 L236 196 H164 Z" fill="#ffffff" stroke="#3c2a21" stroke-width="2.5"/>
-    <path d="M158 98 H242 L234 190 H166 Z" fill="#e7f0e4"/>
-    <ellipse cx="200" cy="98" rx="42" ry="9" fill="#d2e4cd"/>
-    <path d="M214 34 L198 122" stroke="#b43b1b" stroke-width="5" stroke-linecap="round"/>
-    <circle cx="185" cy="84" r="10" fill="#3e6235"/>
-    <circle cx="196" cy="78" r="8" fill="#527e46"/>
+  drink: `<svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi Mint Yogurt Ayran dan Iced Hibiscus">
+    <rect width="360" height="240" fill="#ECEEE9"/>
+    <circle cx="268" cy="74" r="46" fill="none" stroke="#F8B828" stroke-width="16"/>
+    <line x1="36" y1="196" x2="324" y2="196" stroke="#0A0A0A" stroke-width="1.25"/>
+    <polygon points="130,58 228,58 212,196 146,196" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.5"/>
+    <polygon points="136,104 222,104 211,192 147,192" fill="#F8D028"/>
+    <line x1="136" y1="104" x2="222" y2="104" stroke="#0A0A0A" stroke-width="1.25"/>
+    <line x1="202" y1="30" x2="180" y2="144" stroke="#0A0A0A" stroke-width="2.5"/>
+    <circle cx="164" cy="84" r="10" fill="#0A0A0A"/>
+    <circle cx="178" cy="78" r="6" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.25"/>
   </svg>`
 };
 
@@ -122,14 +126,18 @@ const state = {
   category: 'All',
   spiceFilter: 'All',
   search: '',
+  heroSize: 'Regular',
+  heroSpice: 'Medium',
   cart: loadCart(),
-  customizingItemId: null
+  customizingItemId: null,
+  lastFocusedEl: null
 };
 
 function loadCart() {
   try {
     const raw = localStorage.getItem(STORAGE_CART);
-    return raw ? JSON.parse(raw) : [];
+    const parsed = raw ? JSON.parse(raw) : [];
+    return Array.isArray(parsed) ? parsed : [];
   } catch {
     return [];
   }
@@ -147,6 +155,14 @@ function formatRupiah(amount) {
   return 'Rp ' + Number(amount || 0).toLocaleString('id-ID');
 }
 
+function formatShortPrice(amount) {
+  const num = Number(amount || 0);
+  if (num >= 1000 && num % 1000 === 0) {
+    return 'Rp ' + (num / 1000) + 'K';
+  }
+  return formatRupiah(num);
+}
+
 function escapeHTML(str) {
   return String(str)
     .replace(/&/g, '&amp;')
@@ -155,15 +171,76 @@ function escapeHTML(str) {
     .replace(/"/g, '&quot;');
 }
 
+function padTwo(n) {
+  return String(n).padStart(2, '0');
+}
+
 function showToast(msg) {
   const el = document.getElementById('toast');
   if (!el) return;
   el.textContent = msg;
   el.classList.remove('hidden');
   clearTimeout(showToast._timer);
-  showToast._timer = setTimeout(() => el.classList.add('hidden'), 2500);
+  showToast._timer = setTimeout(() => el.classList.add('hidden'), 2600);
 }
 
+function getSpiceDotClass(spice) {
+  if (spice === 'Spicy' || spice === 'Extra Pedas') return 'status-dot--solar';
+  if (spice === 'Medium') return 'status-dot--ink';
+  return 'status-dot--ring';
+}
+
+function addItemToCart({ item, size, spice, toppings, unitPrice }) {
+  const sig = `${item.id}|${size}|${spice}|${toppings.join(',')}`;
+  const existing = state.cart.find((c) => c.sig === sig);
+  if (existing) {
+    existing.qty += 1;
+  } else {
+    state.cart.push({
+      sig,
+      id: item.id,
+      name: item.name,
+      size,
+      spice,
+      toppings,
+      unitPrice,
+      qty: 1
+    });
+  }
+  saveCart();
+  renderCart();
+  showToast(`${item.name} (${size}) masuk ke ringkasan pesanan.`);
+}
+
+/* ==========================================================================
+   Hero Plate B Flagship Configurator
+   ========================================================================== */
+function syncHeroConfigurator() {
+  const flagship = MENU_ITEMS[0];
+  const sizeObj = SIZE_OPTIONS.find((s) => s.id === state.heroSize) || SIZE_OPTIONS[0];
+  const total = flagship.basePrice + sizeObj.delta;
+
+  const priceEl = document.getElementById('heroLivePrice');
+  const metaEl = document.getElementById('heroSelectionMeta');
+  if (priceEl) priceEl.textContent = formatShortPrice(total);
+  if (metaEl) metaEl.textContent = `${state.heroSize} · ${state.heroSpice}`;
+
+  document.querySelectorAll('[data-hero-size]').forEach((btn) => {
+    const active = btn.dataset.heroSize === state.heroSize;
+    btn.classList.toggle('is-active', active);
+    btn.setAttribute('aria-pressed', String(active));
+  });
+
+  document.querySelectorAll('[data-hero-spice]').forEach((btn) => {
+    const active = btn.dataset.heroSpice === state.heroSpice;
+    btn.classList.toggle('is-active', active);
+    btn.setAttribute('aria-pressed', String(active));
+  });
+}
+
+/* ==========================================================================
+   Catalog Filtering & Rendering
+   ========================================================================== */
 function getFilteredMenu() {
   const q = state.search.trim().toLowerCase();
   return MENU_ITEMS.filter((item) => {
@@ -182,7 +259,12 @@ function getFilteredMenu() {
 function renderMenu() {
   const grid = document.getElementById('menuGrid');
   const empty = document.getElementById('emptyMenu');
+  const countLabel = document.getElementById('menuCountLabel');
   const items = getFilteredMenu();
+
+  if (countLabel) {
+    countLabel.textContent = `${padTwo(items.length)} Hidangan`;
+  }
 
   if (items.length === 0) {
     grid.innerHTML = '';
@@ -191,27 +273,43 @@ function renderMenu() {
   }
 
   empty.classList.add('hidden');
+  const showFeatured = state.category === 'All' && state.spiceFilter === 'All' && !state.search.trim();
+
   grid.innerHTML = items
-    .map((item) => {
+    .map((item, idx) => {
       const media = item.image
-        ? `<img src="${item.image}" alt="${escapeHTML(item.imageAlt || item.name)}">`
+        ? `<img src="${item.image}" alt="${escapeHTML(item.imageAlt || item.name)}" width="275" height="183" decoding="async">`
         : SVG_SIDES[item.svgType] || SVG_SIDES.fries;
+      const featuredClass = showFeatured && idx === 0 ? ' menu-card--featured' : '';
+
       return `
-        <article class="menu-card">
+        <article class="menu-card${featuredClass}">
           <div class="menu-card__media">
             ${media}
-            <span class="menu-card__spice">${escapeHTML(item.spice)}</span>
+            <span class="edge-price-tag sn-vertical-rl tabular">${formatShortPrice(item.basePrice)}</span>
           </div>
           <div class="menu-card__body">
-            <div class="menu-card__cat">
-              <span class="eyebrow">${escapeHTML(item.category)}</span>
-              <span class="diet-tag">${escapeHTML(item.dietTag)}</span>
+            <div class="menu-card__meta-row">
+              <span class="menu-card__index tabular">${padTwo(idx + 1)}</span>
+              <span class="spice-indicator">
+                <span class="status-dot ${getSpiceDotClass(item.spice)}" aria-hidden="true"></span>
+                <span>${escapeHTML(item.spice)}</span>
+              </span>
             </div>
             <h3 class="menu-card__title">${escapeHTML(item.name)}</h3>
+            <p class="menu-card__subtag">${escapeHTML(item.category)} · ${escapeHTML(item.dietTag)}</p>
             <p class="menu-card__desc">${escapeHTML(item.desc)}</p>
             <div class="menu-card__foot">
-              <span class="menu-card__price">${formatRupiah(item.basePrice)}</span>
-              <button type="button" class="btn btn--primary" data-customize-id="${item.id}">Racik &amp; Pesan</button>
+              <span class="menu-card__price tabular">${formatRupiah(item.basePrice)}</span>
+              <div class="menu-card__actions">
+                <button type="button" class="btn btn--outline-ink btn--compact" data-customize-id="${item.id}">Racik</button>
+                <button type="button" class="hairline-plus-btn" data-quick-add-id="${item.id}" aria-label="Tambah cepat ${escapeHTML(item.name)}">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true">
+                    <line x1="12" y1="4" x2="12" y2="20"></line>
+                    <line x1="4" y1="12" x2="20" y2="12"></line>
+                  </svg>
+                </button>
+              </div>
             </div>
           </div>
         </article>
@@ -220,6 +318,9 @@ function renderMenu() {
     .join('');
 }
 
+/* ==========================================================================
+   Customize Item Modal
+   ========================================================================== */
 function computeCustomUnitPrice() {
   const item = MENU_ITEMS.find((i) => i.id === state.customizingItemId);
   if (!item) return 0;
@@ -236,8 +337,9 @@ function openCustomModal(itemId) {
   const item = MENU_ITEMS.find((i) => i.id === itemId);
   if (!item) return;
   state.customizingItemId = itemId;
+  state.lastFocusedEl = document.activeElement;
 
-  document.getElementById('customCategory').textContent = item.category;
+  document.getElementById('customCategory').textContent = `${item.category} · ${item.dietTag}`;
   document.getElementById('customTitle').textContent = item.name;
   document.getElementById('customDesc').textContent = item.desc;
 
@@ -268,54 +370,134 @@ function openCustomModal(itemId) {
 
   document.getElementById('customUnitPrice').textContent = formatRupiah(computeCustomUnitPrice());
   document.getElementById('customModal').classList.remove('hidden');
+  document.getElementById('closeCustomBtn').focus();
 }
 
 function closeCustomModal() {
-  document.getElementById('customModal').classList.add('hidden');
+  const modal = document.getElementById('customModal');
+  if (modal.classList.contains('hidden')) return;
+  modal.classList.add('hidden');
   state.customizingItemId = null;
+  if (state.lastFocusedEl && typeof state.lastFocusedEl.focus === 'function') {
+    state.lastFocusedEl.focus();
+  }
+}
+
+/* ==========================================================================
+   Canonical Plate C Tri-Band Order Bag (Desktop + Mobile Unified Renderer)
+   ========================================================================== */
+function buildCartListHTML() {
+  if (state.cart.length === 0) {
+    return `
+      <div class="triband__empty">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="12" stroke="#F8B828" stroke-width="6"></circle>
+        </svg>
+        <p>Belum ada hidangan dipilih. Klik tombol <strong>+</strong> atau <strong>Racik</strong> pada katalog untuk mulai menyusun pesanan.</p>
+      </div>`;
+  }
+
+  return state.cart
+    .map((entry, idx) => {
+      const refItem = MENU_ITEMS.find((m) => m.id === entry.id);
+      const thumbMedia = refItem && refItem.image
+        ? `<img src="${refItem.image}" alt="${escapeHTML(entry.name)}" width="76" height="76">`
+        : SVG_SIDES[(refItem && refItem.svgType) || 'fries'];
+
+      return `
+        <div class="bag-item">
+          <div class="bag-item__thumb">
+            ${thumbMedia}
+            <span class="bag-item__strip sn-vertical-rl tabular">${formatShortPrice(entry.unitPrice)}</span>
+          </div>
+          <div class="bag-item__info">
+            <h3 class="bag-item__name">${escapeHTML(entry.name)}</h3>
+            <div class="bag-item__meta">${escapeHTML(entry.size)} · ${escapeHTML(entry.spice)}</div>
+            ${
+              entry.toppings && entry.toppings.length
+                ? `<div class="bag-item__toppings">+ ${escapeHTML(entry.toppings.join(', '))}</div>`
+                : ''
+            }
+            <div class="bag-item__line-row">
+              <strong class="bag-item__subtotal tabular">${formatRupiah(entry.unitPrice * entry.qty)}</strong>
+              <button type="button" class="bag-item__remove" data-remove-idx="${idx}">Hapus</button>
+            </div>
+          </div>
+          <div class="hairline-stepper" aria-label="Atur jumlah ${escapeHTML(entry.name)}">
+            <button type="button" class="stepper-btn" data-qty-idx="${idx}" data-delta="1" aria-label="Tambah jumlah ${escapeHTML(entry.name)}">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </button>
+            <span class="stepper-val tabular">${padTwo(entry.qty)}</span>
+            <button type="button" class="stepper-btn" data-qty-idx="${idx}" data-delta="-1" aria-label="Kurangi jumlah ${escapeHTML(entry.name)}">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </button>
+          </div>
+        </div>`;
+    })
+    .join('');
+}
+
+function getSpiceSummary() {
+  if (state.cart.length === 0) return 'Belum dipilih';
+  const unique = [...new Set(state.cart.map((e) => e.spice))];
+  return unique.join(', ');
 }
 
 function renderCart() {
-  const container = document.getElementById('cartItemsContainer');
   const totalQty = state.cart.reduce((sum, entry) => sum + entry.qty, 0);
   const subtotal = state.cart.reduce((sum, entry) => sum + entry.unitPrice * entry.qty, 0);
+  const spiceSummary = getSpiceSummary();
+  const listHTML = buildCartListHTML();
+
+  const desktopList = document.getElementById('desktopCartItems');
+  const drawerList = document.getElementById('cartItemsContainer');
+  if (desktopList) desktopList.innerHTML = listHTML;
+  if (drawerList) drawerList.innerHTML = listHTML;
 
   document.getElementById('cartCount').textContent = String(totalQty);
   document.getElementById('cartTriggerTotal').textContent = formatRupiah(subtotal);
+  document.getElementById('bagCountBadge').textContent = String(totalQty);
+  document.getElementById('drawerCountBadge').textContent = String(totalQty);
+
+  document.getElementById('desktopCartQty').textContent = `${totalQty} Porsi`;
+  document.getElementById('desktopCartSpice').textContent = spiceSummary;
+  document.getElementById('desktopCartSubtotal').textContent = formatRupiah(subtotal);
+  document.getElementById('desktopCartTotal').textContent = formatRupiah(subtotal);
+
+  document.getElementById('drawerCartSpice').textContent = spiceSummary;
   document.getElementById('cartSubtotal').textContent = formatRupiah(subtotal);
+  document.getElementById('drawerCartTotal').textContent = formatRupiah(subtotal);
 
-  if (state.cart.length === 0) {
-    container.innerHTML = `
-      <div class="cart-empty">
-        <p>Keranjang belanja masih kosong.</p>
-        <p style="font-size:0.85rem;">Pilih menu kebab favorit Anda lalu racik tingkat kepedasan dan topping.</p>
-      </div>`;
-    return;
+  document.getElementById('mobileBagCount').textContent = `${totalQty} Porsi`;
+  document.getElementById('mobileBagTotal').textContent = formatRupiah(subtotal);
+
+  const clearBtn = document.getElementById('clearCartBtn');
+  if (clearBtn) {
+    clearBtn.classList.toggle('hidden', state.cart.length === 0);
   }
+}
 
-  container.innerHTML = state.cart
-    .map(
-      (entry, idx) => `
-      <div class="cart-item">
-        <div class="cart-item__top">
-          <strong>${escapeHTML(entry.name)}</strong>
-          <button type="button" class="remove-btn" data-remove-idx="${idx}">Hapus</button>
-        </div>
-        <div class="cart-item__meta">
-          Porsi ${escapeHTML(entry.size)} · Pedas: ${escapeHTML(entry.spice)}
-          ${entry.toppings.length ? `<br>+ ${escapeHTML(entry.toppings.join(', '))}` : ''}
-        </div>
-        <div class="cart-item__bottom">
-          <div class="qty-box">
-            <button type="button" class="qty-btn" data-qty-idx="${idx}" data-delta="-1" aria-label="Kurangi jumlah">-</button>
-            <span class="mono">${entry.qty}</span>
-            <button type="button" class="qty-btn" data-qty-idx="${idx}" data-delta="1" aria-label="Tambah jumlah">+</button>
-          </div>
-          <strong class="mono">${formatRupiah(entry.unitPrice * entry.qty)}</strong>
-        </div>
-      </div>`
-    )
-    .join('');
+/* ==========================================================================
+   WhatsApp Order Generator & Accessible Validation
+   ========================================================================== */
+function clearWaAlert() {
+  const alertEl = document.getElementById('waFormAlert');
+  if (!alertEl) return;
+  alertEl.textContent = '';
+  alertEl.classList.add('hidden');
+}
+
+function showWaAlert(msg) {
+  const alertEl = document.getElementById('waFormAlert');
+  if (!alertEl) return;
+  alertEl.textContent = msg;
+  alertEl.classList.remove('hidden');
+  alertEl.focus();
 }
 
 function buildWhatsAppMessage() {
@@ -324,17 +506,17 @@ function buildWhatsAppMessage() {
   const notes = document.getElementById('waNotes').value.trim();
 
   const lines = [
-    'Halo Kebab Turki Anatolia, saya ingin memesan:',
+    'Halo Anatolia Kebab, saya ingin memesan:',
     ''
   ];
 
   if (state.cart.length === 0) {
-    lines.push('1x Anatolia Beef Kebab Roll (Regular, Medium)');
+    lines.push('1. 1x Anatolia Beef Kebab Roll (Regular, Medium) : Rp 24.000');
   } else {
     state.cart.forEach((entry, idx) => {
-      const tops = entry.toppings.length ? ` | Topping: ${entry.toppings.join(', ')}` : '';
+      const tops = entry.toppings && entry.toppings.length ? ` | Topping: ${entry.toppings.join(', ')}` : '';
       lines.push(
-        `${idx + 1}. ${entry.qty}x ${entry.name} (${entry.size}, ${entry.spice}${tops}) — ${formatRupiah(
+        `${idx + 1}. ${entry.qty}x ${entry.name} (${entry.size}, ${entry.spice}${tops}) : ${formatRupiah(
           entry.unitPrice * entry.qty
         )}`
       );
@@ -353,7 +535,72 @@ function buildWhatsAppMessage() {
   document.getElementById('openWaLinkBtn').href = `https://wa.me/?text=${encodeURIComponent(message)}`;
 }
 
+function openCartDrawer() {
+  state.lastFocusedEl = document.activeElement;
+  document.getElementById('cartDrawer').classList.remove('hidden');
+  document.getElementById('closeCartBtn').focus();
+}
+
+function closeCartDrawer() {
+  const drawer = document.getElementById('cartDrawer');
+  if (drawer.classList.contains('hidden')) return;
+  drawer.classList.add('hidden');
+  if (state.lastFocusedEl && typeof state.lastFocusedEl.focus === 'function') {
+    state.lastFocusedEl.focus();
+  }
+}
+
+function openWaModal() {
+  document.getElementById('cartDrawer').classList.add('hidden');
+  state.lastFocusedEl = document.activeElement;
+  clearWaAlert();
+  buildWhatsAppMessage();
+  document.getElementById('waModal').classList.remove('hidden');
+  document.getElementById('waCustomerName').focus();
+}
+
+function closeWaModal() {
+  const modal = document.getElementById('waModal');
+  if (modal.classList.contains('hidden')) return;
+  modal.classList.add('hidden');
+  clearWaAlert();
+  if (state.lastFocusedEl && typeof state.lastFocusedEl.focus === 'function') {
+    state.lastFocusedEl.focus();
+  }
+}
+
+/* ==========================================================================
+   Event Wiring
+   ========================================================================== */
 function initEvents() {
+  // Hero Plate B Flagship Size & Spice Discs
+  document.querySelectorAll('[data-hero-size]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.heroSize = btn.dataset.heroSize;
+      syncHeroConfigurator();
+    });
+  });
+
+  document.querySelectorAll('[data-hero-spice]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.heroSpice = btn.dataset.heroSpice;
+      syncHeroConfigurator();
+    });
+  });
+
+  document.getElementById('heroQuickAddBtn').addEventListener('click', () => {
+    const flagship = MENU_ITEMS[0];
+    const sizeObj = SIZE_OPTIONS.find((s) => s.id === state.heroSize) || SIZE_OPTIONS[0];
+    addItemToCart({
+      item: flagship,
+      size: state.heroSize,
+      spice: state.heroSpice,
+      toppings: [],
+      unitPrice: flagship.basePrice + sizeObj.delta
+    });
+  });
+
+  // Category Tabs
   document.querySelectorAll('.tab-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       document.querySelectorAll('.tab-btn').forEach((b) => {
@@ -367,6 +614,7 @@ function initEvents() {
     });
   });
 
+  // Spice Filter & Search
   document.getElementById('spiceFilter').addEventListener('change', (e) => {
     state.spiceFilter = e.target.value;
     renderMenu();
@@ -391,10 +639,27 @@ function initEvents() {
     renderMenu();
   });
 
+  // Delegated Catalog & Cart Actions
   document.addEventListener('click', (e) => {
     const customizeBtn = e.target.closest('[data-customize-id]');
     if (customizeBtn) {
       openCustomModal(customizeBtn.dataset.customizeId);
+      return;
+    }
+
+    const quickAddBtn = e.target.closest('[data-quick-add-id]');
+    if (quickAddBtn) {
+      const item = MENU_ITEMS.find((m) => m.id === quickAddBtn.dataset.quickAddId);
+      if (item) {
+        const defaultSpice = item.spice === 'Spicy' ? 'Extra Pedas' : item.spice;
+        addItemToCart({
+          item,
+          size: 'Regular',
+          spice: defaultSpice,
+          toppings: [],
+          unitPrice: item.basePrice
+        });
+      }
       return;
     }
 
@@ -417,9 +682,11 @@ function initEvents() {
       state.cart.splice(idx, 1);
       saveCart();
       renderCart();
+      showToast('Item dihapus dari ringkasan pesanan.');
     }
   });
 
+  // Customize Form
   const customForm = document.getElementById('customForm');
   customForm.addEventListener('change', () => {
     document.getElementById('customUnitPrice').textContent = formatRupiah(computeCustomUnitPrice());
@@ -437,27 +704,8 @@ function initEvents() {
     );
     const unitPrice = computeCustomUnitPrice();
 
-    const sig = `${item.id}|${size}|${spice}|${toppings.join(',')}`;
-    const existing = state.cart.find((c) => c.sig === sig);
-    if (existing) {
-      existing.qty += 1;
-    } else {
-      state.cart.push({
-        sig,
-        id: item.id,
-        name: item.name,
-        size,
-        spice,
-        toppings,
-        unitPrice,
-        qty: 1
-      });
-    }
-
-    saveCart();
-    renderCart();
+    addItemToCart({ item, size, spice, toppings, unitPrice });
     closeCustomModal();
-    showToast(`${item.name} ditambahkan ke keranjang.`);
   });
 
   document.getElementById('closeCustomBtn').addEventListener('click', closeCustomModal);
@@ -465,63 +713,82 @@ function initEvents() {
     if (e.target.id === 'customModal') closeCustomModal();
   });
 
-  const cartDrawer = document.getElementById('cartDrawer');
+  // Header Bag Button: scroll to live Tri-Band Bag on desktop, open drawer on mobile
   document.getElementById('openCartBtn').addEventListener('click', () => {
-    cartDrawer.classList.remove('hidden');
+    if (window.innerWidth > 1080) {
+      const bagEl = document.getElementById('orderBag');
+      if (bagEl) {
+        bagEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    } else {
+      openCartDrawer();
+    }
   });
-  document.getElementById('closeCartBtn').addEventListener('click', () => {
-    cartDrawer.classList.add('hidden');
-  });
-  cartDrawer.addEventListener('click', (e) => {
-    if (e.target === cartDrawer) cartDrawer.classList.add('hidden');
+
+  document.getElementById('mobileOpenBagBtn').addEventListener('click', openCartDrawer);
+  document.getElementById('closeCartBtn').addEventListener('click', closeCartDrawer);
+  document.getElementById('cartDrawer').addEventListener('click', (e) => {
+    if (e.target.id === 'cartDrawer') closeCartDrawer();
   });
 
   document.getElementById('clearCartBtn').addEventListener('click', () => {
     state.cart = [];
     saveCart();
     renderCart();
-    showToast('Keranjang belanja dikosongkan.');
+    showToast('Ringkasan pesanan dikosongkan.');
   });
 
-  const waModal = document.getElementById('waModal');
-  function openWaModal() {
-    cartDrawer.classList.add('hidden');
-    buildWhatsAppMessage();
-    waModal.classList.remove('hidden');
-  }
-
+  // Checkout / WhatsApp Triggers
   document.getElementById('openWaModalBtn').addEventListener('click', openWaModal);
+  document.getElementById('drawerCheckoutBtn').addEventListener('click', openWaModal);
+  document.getElementById('mobileCheckoutBtn').addEventListener('click', openWaModal);
   document.getElementById('heroOrderBtn').addEventListener('click', openWaModal);
-  document.getElementById('closeWaBtn').addEventListener('click', () => waModal.classList.add('hidden'));
-  waModal.addEventListener('click', (e) => {
-    if (e.target === waModal) waModal.classList.add('hidden');
+  document.getElementById('closeWaBtn').addEventListener('click', closeWaModal);
+  document.getElementById('waModal').addEventListener('click', (e) => {
+    if (e.target.id === 'waModal') closeWaModal();
   });
 
   ['waCustomerName', 'waDeliveryMode', 'waNotes'].forEach((id) => {
-    document.getElementById(id).addEventListener('input', buildWhatsAppMessage);
-    document.getElementById(id).addEventListener('change', buildWhatsAppMessage);
+    document.getElementById(id).addEventListener('input', () => {
+      clearWaAlert();
+      buildWhatsAppMessage();
+    });
+    document.getElementById(id).addEventListener('change', () => {
+      clearWaAlert();
+      buildWhatsAppMessage();
+    });
+  });
+
+  document.getElementById('openWaLinkBtn').addEventListener('click', (e) => {
+    const mode = document.getElementById('waDeliveryMode').value;
+    const notes = document.getElementById('waNotes').value.trim();
+    if (mode.includes('Delivery') && !notes) {
+      e.preventDefault();
+      showWaAlert('Lengkapi alamat pengantaran pada kolom Catatan Tambahan sebelum mengirim pesanan delivery.');
+    }
   });
 
   document.getElementById('copyWaBtn').addEventListener('click', async () => {
     const text = document.getElementById('waMessagePreview').value;
     try {
       await navigator.clipboard.writeText(text);
-      showToast('Format pesanan WhatsApp disalin!');
+      showToast('Format pesanan WhatsApp berhasil disalin.');
     } catch {
       document.getElementById('waMessagePreview').select();
-      showToast('Teks dipilih, silakan tekan Ctrl+C.');
+      showToast('Teks dipilih. Tekan Ctrl+C untuk menyalin.');
     }
   });
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       closeCustomModal();
-      cartDrawer.classList.add('hidden');
-      waModal.classList.add('hidden');
+      closeCartDrawer();
+      closeWaModal();
     }
   });
 }
 
+syncHeroConfigurator();
 renderMenu();
 renderCart();
 initEvents();
