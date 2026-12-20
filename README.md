@@ -1,6 +1,6 @@
-﻿# Kebab Turki Anatolia — Artisan Culinary Storefront
+﻿# Anatolia Kebab: Katalog Kuliner & Pemesanan
 
-Katalog menu kuliner kebab interaktif bergaya toko kuliner modern dengan kustomisasi porsi, level pedas, ekstra topping, keranjang belanja persisten (`localStorage`), dan generator format pesanan WhatsApp.
+Katalog menu kuliner kebab interaktif dengan konfigurasi porsi cepat, filter kategori dan level pedas, kustomisasi ekstra topping, ringkasan pesanan langsung berbasis `localStorage`, serta generator format pesan WhatsApp.
 
 ## Live Demo
 
@@ -8,17 +8,17 @@ Katalog menu kuliner kebab interaktif bergaya toko kuliner modern dengan kustomi
 
 ## Fitur Utama
 
-- **Kategori & Filter Rasa**: Tab kategori (`Semua Menu`, `Signatures`, `Platters`, `Sides & Drinks`), filter level pedas/diet (`Mild`, `Medium`, `Spicy`, `Vegetarian`), dan pencarian menu langsung.
-- **Modal Kustomisasi Hidangan**: Pilih ukuran porsi (`Regular`, `Large`, `Jumbo`), level kepedasan, serta ekstra topping dengan kalkulasi harga otomatis.
-- **Keranjang Belanja Persisten**: Laci keranjang dengan pengatur jumlah item (`+/-`), hapus item, subtotal langsung, dan penyimpanan di `localStorage`.
-- **WhatsApp Order Message Generator**: Format pesanan terstruktur siap salin atau dibuka langsung melalui WhatsApp.
+- **Racik Cepat Flagship**: Pilih ukuran porsi (`Regular`, `Large`, `Jumbo`) dan tingkat kepedasan (`Mild`, `Medium`, `Extra Pedas`) langsung di area utama dengan pembaruan harga seketika.
+- **Katalog Menu & Filter**: Tab kategori (`Semua Menu`, `Signatures`, `Platters`, `Sides & Drinks`), filter level pedas atau diet vegetarian, pencarian langsung, serta tombol tambah cepat dan kustomisasi detail.
+- **Ringkasan Pesanan Persisten**: Panel ringkasan pesanan di desktop dan laci keranjang di mobile dengan pengatur jumlah item (`+`/`-`), daftar topping, kalkulasi subtotal otomatis, dan penyimpanan di `localStorage`.
+- **Konfirmasi Order WhatsApp**: Generator pesan pesanan terstruktur dengan validasi alamat pengantaran, salin teks satu klik, dan tautan langsung ke WhatsApp.
 
 ## Struktur Berkas
 
 ```text
 katalog-kuliner-kebab/
-├── index.html          # Storefront utama & modal pemesanan
-├── styles.css          # Tema kuliner hangat responsif (desktop & mobile)
-├── app.js              # Logika katalog, kustomisasi, keranjang & WhatsApp generator
-└── gambar/             # Foto produk asli (kebab plate.jpeg, kebab roll.jpeg)
+├── index.html          # Halaman utama storefront, katalog, ringkasan pesanan, dan modal
+├── styles.css          # Sistem tata letak responsif dan tipografi editorial
+├── app.js              # Logika katalog, filter, kustomisasi, keranjang, dan pesan WhatsApp
+└── gambar/             # Dokumentasi foto produk (kebab plate.jpeg, kebab roll.jpeg)
 ```
