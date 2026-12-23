@@ -1,3 +1,7 @@
+# katalog-kuliner-kebab
+
+![katalog-kuliner-kebab preview](assets/preview.png)
+
 ﻿# Anatolia Kebab: Katalog Kuliner & Pemesanan
 
 Katalog menu kuliner kebab interaktif dengan konfigurasi porsi cepat, filter kategori dan level pedas, kustomisasi ekstra topping, ringkasan pesanan langsung berbasis `localStorage`, serta generator format pesan WhatsApp.
