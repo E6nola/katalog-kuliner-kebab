@@ -78,30 +78,30 @@ const MENU_ITEMS = [
 
 const SVG_SIDES = {
   fries: `<svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi Sumac Crispy Fries dan saus garlic toum">
-    <rect width="360" height="240" fill="#ECEEE9"/>
-    <circle cx="88" cy="182" r="56" fill="none" stroke="#F8B828" stroke-width="18"/>
-    <line x1="36" y1="196" x2="324" y2="196" stroke="#0A0A0A" stroke-width="1.25"/>
-    <g fill="#F8D028" stroke="#0A0A0A" stroke-width="1.25">
+    <rect width="360" height="240" fill="#F5F5F7"/>
+    <circle cx="88" cy="182" r="56" fill="none" stroke="#6E6E73" stroke-width="18"/>
+    <line x1="36" y1="196" x2="324" y2="196" stroke="#1D1D1F" stroke-width="1.25"/>
+    <g fill="#1D1D1F" stroke="#1D1D1F" stroke-width="1.25">
       <rect x="118" y="64" width="16" height="72" transform="rotate(-7 118 64)"/>
       <rect x="144" y="50" width="16" height="84"/>
       <rect x="170" y="44" width="16" height="90"/>
       <rect x="196" y="54" width="16" height="80" transform="rotate(6 196 54)"/>
     </g>
-    <polygon points="108,112 224,112 210,196 122,196" fill="#0A0A0A"/>
+    <polygon points="108,112 224,112 210,196 122,196" fill="#1D1D1F"/>
     <rect x="134" y="144" width="64" height="20" fill="#FFFFFF"/>
-    <circle cx="272" cy="166" r="28" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.25"/>
-    <circle cx="272" cy="166" r="14" fill="#F8D028"/>
+    <circle cx="272" cy="166" r="28" fill="#FFFFFF" stroke="#1D1D1F" stroke-width="1.25"/>
+    <circle cx="272" cy="166" r="14" fill="#1D1D1F"/>
   </svg>`,
   drink: `<svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi Mint Yogurt Ayran dan Iced Hibiscus">
-    <rect width="360" height="240" fill="#ECEEE9"/>
-    <circle cx="268" cy="74" r="46" fill="none" stroke="#F8B828" stroke-width="16"/>
-    <line x1="36" y1="196" x2="324" y2="196" stroke="#0A0A0A" stroke-width="1.25"/>
-    <polygon points="130,58 228,58 212,196 146,196" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.5"/>
-    <polygon points="136,104 222,104 211,192 147,192" fill="#F8D028"/>
-    <line x1="136" y1="104" x2="222" y2="104" stroke="#0A0A0A" stroke-width="1.25"/>
-    <line x1="202" y1="30" x2="180" y2="144" stroke="#0A0A0A" stroke-width="2.5"/>
-    <circle cx="164" cy="84" r="10" fill="#0A0A0A"/>
-    <circle cx="178" cy="78" r="6" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.25"/>
+    <rect width="360" height="240" fill="#F5F5F7"/>
+    <circle cx="268" cy="74" r="46" fill="none" stroke="#6E6E73" stroke-width="16"/>
+    <line x1="36" y1="196" x2="324" y2="196" stroke="#1D1D1F" stroke-width="1.25"/>
+    <polygon points="130,58 228,58 212,196 146,196" fill="#FFFFFF" stroke="#1D1D1F" stroke-width="1.5"/>
+    <polygon points="136,104 222,104 211,192 147,192" fill="#1D1D1F"/>
+    <line x1="136" y1="104" x2="222" y2="104" stroke="#1D1D1F" stroke-width="1.25"/>
+    <line x1="202" y1="30" x2="180" y2="144" stroke="#1D1D1F" stroke-width="2.5"/>
+    <circle cx="164" cy="84" r="10" fill="#1D1D1F"/>
+    <circle cx="178" cy="78" r="6" fill="#FFFFFF" stroke="#1D1D1F" stroke-width="1.25"/>
   </svg>`
 };
 
@@ -391,7 +391,7 @@ function buildCartListHTML() {
     return `
       <div class="triband__empty">
         <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-          <circle cx="18" cy="18" r="12" stroke="#F8B828" stroke-width="6"></circle>
+          <circle cx="18" cy="18" r="12" stroke="#6E6E73" stroke-width="6"></circle>
         </svg>
         <p>Belum ada hidangan dipilih. Klik tombol <strong>+</strong> atau <strong>Racik</strong> pada katalog untuk mulai menyusun pesanan.</p>
       </div>`;
